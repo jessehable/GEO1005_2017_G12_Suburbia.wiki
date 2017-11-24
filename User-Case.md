@@ -7,13 +7,13 @@
 **How**: Combine potentially interesting information in 1 location (computer/smartphone app) based on user’s gps location and provide him with location-dependant data, such as air quality and accessibility by public transport to aid him in his decision.
 
 Other interesting data might include:
-vicinity of schools
-vicinity of parks 
-vicinity of recreational activities (sports & arts)
-Energy Label of the house
-WOZ value (Real estate valuation)
-Traveltime daily commute
-vicinity of organic supermarkets
+* vicinity of schools
+* vicinity of parks 
+* vicinity of recreational activities (sports & arts)
+* Energy Label of the house
+* WOZ value (Real estate valuation)
+* Traveltime daily commute
+* vicinity of organic supermarkets
 
 ## Storyline
 **Who**: Peter & Naomi
@@ -27,8 +27,10 @@ Having had a strong emphasis on sustainability in his studies, Peter would like 
 
 ## UX Flow
 
+**General search flow**
 [[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/2017-11-21%20UX%20Flow%20-general.png|alt=octocat]]
 **figure:** General search UX flow
 
+**Specific search flow**
 [[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/2017-11-21%20UX%20Flow.png|alt=octocat]]
 **figure:** Specific search UX flow
