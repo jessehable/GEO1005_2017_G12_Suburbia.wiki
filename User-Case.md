@@ -24,3 +24,11 @@ Having had a strong emphasis on sustainability in his studies, Peter would like 
 **Context**:  Peter has been living with his fiance for two years and they are looking into buying a house together, since they are planning on having a family together. They want to make sure their kids grow up in a safe place, where they get the right incentives and stimuli to grow up as perfect sustainable adults.
 
 **Ownership**: Peter wants to buy the perfect house that fits all their needs, but doesn’t have the time to make a proper analysis of the situation. Afraid that Naomi will be disappointed & leave him if he picks the wrong house, he turns to the Suburbia app to aid in his decision.
+
+## UX Flow
+
+[[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/2017-11-21%20UX%20Flow%20-general.png|alt=octocat]]
+**figure:** General search UX flow
+
+[[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/2017-11-21%20UX%20Flow.png|alt=octocat]]
+**figure:** Specific search UX flow
