@@ -1,1 +1,0 @@
-![](https://www.google.nl/search?safe=off&biw=2135&bih=1056&tbm=isch&sa=1&ei=_aEWWoOsI4jOgAbln7HwBA&q=suburbia+icon&oq=suburbia+icon&gs_l=psy-ab.3...1877.2341.0.2516.5.5.0.0.0.0.113.469.3j2.5.0....0...1c.1.64.psy-ab..0.3.241...0j0i67k1j0i30k1j0i8i30k1j0i24k1j0i8i13i30k1.0.vINJIAsLt5g#imgrc=EmVcrrTsvcxG6M:)
