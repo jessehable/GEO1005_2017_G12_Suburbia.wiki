@@ -1,10 +1,10 @@
-# Design methodology
+## Design methodology
 
 blaten over argumentatie interface en design voor interaction #meerIOtermen
 
-# Concept
+## Concept
 
 blaten over conceptueel ontwerp
 
-# User Interface
+## User Interface
 inhoudelijk blaten over de app
