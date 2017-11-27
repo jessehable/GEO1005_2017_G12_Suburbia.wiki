@@ -8,11 +8,11 @@ blaten over conceptueel ontwerp
 
 ## UX Flow
 
-**General search flow**
+**First design impretion in QT Designer**
 [[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/First impretion.jpg|alt=octocat]]
 **figure:** General search UX flow
-**General search flow**
-[[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/Layer GUI.jpg|alt=octocat]]
+**Layers**
+[[https://github.com/jessehable/GEO1005_2017-12/blob/master/Graphics/Layer Gui.jpg|alt=octocat]]
 **figure:** General search UX flow
 
 ## User Interface
