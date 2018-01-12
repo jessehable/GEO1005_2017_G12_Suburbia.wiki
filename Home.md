@@ -1,1 +1,19 @@
-Welcome to the GEO1005_2017_G12_Suburbia wiki!
+# Suburbia
+
+Welcome to the Suburbia wiki for the course Spatial Decision Support for Planning and Crisis Management (GEO1005) at Delft University of Technology.
+
+All documentation on the groundbreaking app _Suburbia_ can be found on this wiki. Spanning from initial concepts and user flows, to the actual code and results of the tool.
+
+_Suburbia aims to help Young Urban Professionals in finding the perfect home for them to settle down!_
+
+
+
+## Authors
+* Jesse Hable - 4259637
+* Elias Vetter - 4221575
+* Mark Hupkens - 4167813
+
+
+
+
+
