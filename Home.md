@@ -10,8 +10,9 @@ _Suburbia aims to help Young Urban Professionals in finding the perfect neighbor
 
 ## Authors
 * Jesse Hablé - 4259637
-* Elias Vetter - 4221575
 * Mark Hupkens - 4167813
+* Elias Vetter - 4221575
+
 
 
 
